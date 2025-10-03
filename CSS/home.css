@@ -1,0 +1,382 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #262626;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.web-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../Assets/image/Website_Background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.main {
+    flex: 1;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: #333333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.willify-logo {
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    width: 80px;
+    height: auto;
+}
+
+.willify-text {
+    position: absolute;
+    top: 22px;
+    left: 97px;
+    font-size: 24px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin-right: 20px;
+    transition: background-color 0.1s ease;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    position: relative;
+}
+
+.navbar ul li a::before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.navbar ul li a:hover::before {
+    background-color: #ffffff;
+}
+
+.navbar ul li a:hover {
+     opacity: 0.5;
+}
+
+.welcome-title {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+.footer {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: auto;
+}
+
+.banner {
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.banner h2 {
+    margin: 0;
+    font-size: 48px;
+}
+
+
+
+.tagline,
+.tagline2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.tagline2 {
+    margin-bottom: 90px;
+}
+
+.explore-border {
+    margin-top: 20px;
+    padding: 15px 20px;
+    font-size: 16px;
+    color: #333;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.explore-border:hover {
+    background-color: #c5c5c5;
+}
+
+.best-sell,
+.recommendations {
+    margin-top: 40px;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.best-sell h2,
+.recommendations h2 {
+    margin: 0;
+    font-size: 36px;
+    margin-top: 5px;
+}
+
+.best-sell .song,
+.recommendations .song {
+    display: inline-block;
+    margin: 20px;
+}
+
+.best-sell .song img,
+.recommendations .song img {
+    width: 200px;
+    height: auto;
+    border: 3px solid #fff;
+    border-radius: 5px;
+}
+
+.album h3,
+.song h3 {
+    margin-bottom: 5px;
+}
+
+.album p,
+.song p {
+    margin-top: 5px;
+}
+
+.album,
+.song {
+    transition: transform 0.3s ease;
+}
+
+.album:hover,
+.song:hover {
+    transform: scale(1.05);
+}
+
+.album:not(:hover),
+.song:not(:hover) {
+    transform: scale(1);
+}
+
+.border-line {
+    border: none;
+    border-top: 2px solid #ffffff;
+    width: 50%;
+    margin: 40px auto;
+    opacity: 0.5;
+}
+
+#back-top {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+#back-top:hover {
+    background-color: #555;
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: white;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+@media (max-width: 768px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        position: static;
+        margin-top: 10px;
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul {
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .banner h2 {
+        font-size: 36px;
+    }
+
+    .banner .tagline,
+    .tagline2 {
+        font-size: 18px;
+    }
+
+    .best-sell .song,
+    .recommendations .song {
+        margin: 10px;
+    }
+
+    .best-sell .song img,
+    .recommendations .song img {
+        width: 150px;
+    }
+
+    .best-sell h2,
+    .recommendations h2 {
+        font-size: 24px;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul {
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .banner h2 {
+        font-size: 36px;
+    }
+
+    .banner .tagline,
+    .tagline2 {
+        font-size: 18px;
+    }
+
+    .best-sell .song,
+    .recommendations .song {
+        margin: 10px;
+    }
+
+    .best-sell .song img,
+    .recommendations .song img {
+        width: 150px;
+    }
+
+    .best-sell h2,
+    .recommendations h2 {
+        font-size: 24px;
+    }
+}

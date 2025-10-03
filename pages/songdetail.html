@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Willify - Song Detail</title>
+    <link rel="stylesheet" href="../CSS/songdetail.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet"/>
+  </head>
+  <body>
+    <div class="web-background"></div>
+    <header class="header">
+      <div class="container">
+        <img src="../Assets/image/Willify_logo.png" alt="Willify Logo" class="willify-logo"/>
+        <span class="willify-text">WILLIFY</span>
+        <nav class="navbar">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="song.html">Songs</a></li>
+            <li><a href="songdetail.html">Song Detail</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="song-container">
+        <div class="song-detail-container">
+          <div class="song-border">
+            <a class="arrow-song">
+              <span class="arrow-left">&lt;</span>
+              <img id="song-image" class="song-image" src="" alt="Song 1" />
+              <span class="arrow-right">&gt;</span>
+            </a>
+            <h2 class="song-title">Title</h2>
+            <audio controls class="music-player" id="audio-player">
+              <source src="" type="audio/mp3" />
+            </audio>
+          </div>
+          <div class="details" id="details-dropdown">Details ⮟</div>
+          <div class="details-border">
+            <p class="details-content">
+              <b>Title</b> : <b>Artist</b>: <b>Album</b> : <b>genre</b>:
+              <b>Released</b> :
+            </p>
+          </div>
+        </div>
+        <div class="lyric-border">
+          <p class="lyric">Lyrics</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="copyright">&copy; 2024 Willify. All rights reserved. Designed by Hubertus Kenneth Alfragisa</div>
+    </footer>
+    <script src="../JavaScript/songdetail.js"></script>
+  </body>
+</html>

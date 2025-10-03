@@ -1,0 +1,297 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #262626;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.web-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../Assets/image/Website_Background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.willify-logo {
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    width: 80px;
+    height: auto;
+}
+
+.willify-text {
+    position: absolute;
+    top: 22px;
+    left: 97px;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin-right: 20px;
+    transition: background-color 0.1s ease;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    position: relative;
+}
+
+.navbar ul li a::before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.navbar ul li a:hover::before {
+    background-color: #ffffff;
+}
+
+.navbar ul li a:hover {
+    opacity: 0.5;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.images-left {
+    float: left;
+    margin-right: 20px;
+    border-radius: 15px;
+}
+
+.images-right {
+    float: right;
+    margin-left: 20px;
+    border-radius: 15px;
+}
+
+.text {
+    padding-top: 40px;
+}
+
+.text-top {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: justify;
+}
+
+.text-bottom {
+    margin-bottom: 100px;
+    text-align: justify;
+}
+
+.founder {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.founder-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 10px;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.founder-name {
+    text-align: center;
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: white;
+}
+
+@media (max-width: 768px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        position: static;
+        margin-top: 10px;
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul {
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .founder-title {
+        font-size: 20px;
+    }
+
+    .images-left,
+    .images-right {
+        max-width: 50%;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul {
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .page-title {
+        font-size: 22px;
+    }
+
+    .founder-title {
+        font-size: 22px;
+    }
+
+    .images-left,
+    .images-right {
+        max-width: 100%;
+    }
+}

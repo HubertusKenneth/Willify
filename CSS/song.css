@@ -1,0 +1,381 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #262626;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.web-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../Assets/image/Website_Background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.main {
+    flex: 1;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.willify-logo {
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 80px;
+    height: auto;
+}
+
+.willify-text {
+    position: absolute;
+    top: 22px;
+    left: 97px;
+    font-size: 24px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+
+.navbar ul {
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    position: relative;
+}
+
+.navbar ul li a::before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar ul li a:hover::before {
+    background-color: #ffffff;
+}
+
+.navbar ul li a:hover {
+    opacity: 0.5;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.title {
+    padding: 40px;
+    padding-top: 30px;
+    text-align: center;
+    margin: 0 auto;
+    font-size: large;
+}
+
+.song {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3rem;
+}
+
+.song img {
+    width: 200px;
+    height: auto;
+    border: 3px solid #fff;
+    border-radius: 5px;
+}
+
+.album {
+    padding-right: 60px;
+}
+
+.album h3 {
+    margin-bottom: 10px;
+}
+
+.album p {
+    margin-top: 5px;
+}
+
+.description:hover .overlay {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.description img {
+    transition: transform 0.3s ease;
+}
+
+.description:hover img {
+    transform: scale(1.1);
+}
+
+.description {
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.3s ease;
+    background-color: rgba(5, 5, 5, 0.728);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+.decoration {
+    width: 100%;
+    text-align: center;
+    font-size: large;
+    padding-top: 100px;
+    margin-bottom: 50px;
+}
+
+.decoration img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 200px;
+    opacity: 0.5;
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: white;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+@media (max-width: 768px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        position: static;
+        margin-top: 10px;
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .title h1 {
+        font-size: 24px;
+    }
+
+    .song {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .song img {
+        width: 150px;
+    }
+
+    .album {
+        padding-right: 0;
+        text-align: center;
+    }
+
+    .overlay {
+        width: 156px;
+        height: auto;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    .web-background {
+        background-position: center;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .willify-logo {
+        position: static;
+        width: 70px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .willify-text {
+        display: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .song {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .song img {
+        width: 180px;
+    }
+
+    .album {
+        padding-right: 20px;
+    }
+
+    .title h1 {
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+    .container {
+        padding: 0 15px;
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+
+    .header {
+        padding: 10px 15px;
+    }
+
+    .willify-logo {
+        width: 70px;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .title h1 {
+        font-size: 28px;
+    }
+
+    .song {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1rem;
+    }
+
+    .song img {
+        width: 150px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .album {
+        padding-right: 20px;
+    }
+
+    .overlay {
+        width: 155px;
+        height: auto;
+    }
+
+    .text {
+        font-size: small;
+    }
+
+    .description:hover img {
+        transform: scale(1.05);
+    }
+
+    .description:hover .overlay {
+        transform: scale(1.05);
+    }
+
+    .decoration img {
+        width: 80px;
+        height: 80px;
+    }
+}
